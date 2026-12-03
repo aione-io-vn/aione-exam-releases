@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng AIONE EXAM
 
-Áp dụng cho phiên bản 1.0.10. Ảnh minh họa dùng dữ liệu mẫu.
+Áp dụng cho phiên bản 1.0.11. Ảnh minh họa dùng dữ liệu mẫu.
 
 AIONE EXAM tổ chức thi trắc nghiệm trong mạng LAN của trường, tối đa 50 học sinh thi cùng lúc. Máy giáo viên chạy máy chủ. Học sinh chỉ cần trình duyệt, không cần Internet.
 
@@ -68,25 +68,38 @@ Học sinh đăng nhập ở trang chính, **không** thêm `/giaovien`.
 
 ![Trang quản lý học sinh](images/03-hoc-sinh.png)
 
+Trang **Học sinh** chia hai cột: **Lớp học** bên trái, danh sách học sinh bên phải.
+
+### Lớp học
+
+- Bấm **+** để thêm lớp, có thể ghi năm học. Lớp cũng tự được tạo khi thêm hoặc nhập học sinh với tên lớp mới.
+- Chọn một lớp để xem sĩ số, số em đang khóa và các nút:
+  - **Sửa lớp:** đổi tên hoặc năm học. Tên mới áp dụng cho học sinh, đợt thi và kết quả cũ của lớp. Cuối năm dùng cách này để lên lớp, ví dụ 11A1 thành 12A1. Nếu tên mới đã có, hãy đổi tên hoặc lưu trữ lớp cũ trước.
+  - **Lưu trữ:** dùng cho lớp đã ra trường. Học sinh của lớp bị khóa đăng nhập và lớp được ẩn, điểm cũ vẫn giữ. Không lưu trữ được khi lớp đang dự đợt thi chưa đóng. **Bỏ lưu trữ** mở khóa tất cả học sinh của lớp.
+  - **Xóa lớp:** xóa tài khoản của cả lớp. Bài thi đã có được giữ lại.
+- Đánh dấu **Hiện lớp đã lưu trữ** để xem lại các lớp đó.
+
 ### Nhập từ Excel
 
-1. Bấm **Tải Excel mẫu**.
-2. Điền bốn cột **Họ tên**, **Tên đăng nhập**, **Mật khẩu**, **Lớp**, tối đa 1.000 học sinh mỗi tệp.
+1. Bấm **Nhập Excel**. Trong hộp thoại có nút **Tải Excel mẫu**.
+2. Tệp gồm bốn cột **Họ tên**, **Tên đăng nhập**, **Mật khẩu**, **Lớp**, tối đa 1.000 học sinh.
    - Tên đăng nhập: 3–30 ký tự, chỉ gồm chữ không dấu, số và các dấu `.` `_` `-`.
-   - Mật khẩu: 4–50 ký tự.
+   - Mật khẩu: 4–50 ký tự. **Để trống thì hệ thống tự tạo.**
    - Đặt ô là dạng **Văn bản** nếu tên đăng nhập hoặc mật khẩu bắt đầu bằng số 0.
-3. Chọn tệp ở khung **Nhập dữ liệu từ Excel** rồi bấm **Nhập danh sách**.
+3. Đánh dấu **Cập nhật học sinh đã có** nếu muốn đổi họ tên và lớp của các em đã có theo tệp. Mật khẩu của các em này giữ nguyên.
+4. Bấm **Kiểm tra tệp**. Hệ thống cho biết số em thêm mới, cập nhật, không đổi, bị bỏ qua và lý do từng dòng lỗi. **Chưa có gì được lưu ở bước này.**
+5. Bấm **Xác nhận nhập**. Sau đó bấm **Tải tài khoản và mật khẩu** để lấy danh sách phát cho học sinh. Nhập nhầm thì bấm **Hoàn tác lần nhập**.
 
-Các dòng hợp lệ được lưu. Các dòng bị bỏ qua hiện cùng số dòng và lý do. Nếu nhập nhầm, bấm **Xóa lần nhập này**.
+Danh sách mật khẩu chỉ giữ trong 5 phút. Hệ thống không lưu mật khẩu dạng đọc được, nên quá thời gian này thì phải đặt lại mật khẩu.
 
-Sau khi nhập, nút **Xuất danh sách tài khoản** xuất hiện trong 5 phút để tải danh sách phát cho học sinh. Hãy tải ngay, vì sau đó hệ thống không xem lại được mật khẩu.
+### Thao tác với học sinh
 
-### Thao tác từng học sinh
+- **Thêm học sinh**, **Sửa** (biểu tượng bút), **Đặt lại mật khẩu** (biểu tượng chìa khóa) và **Xóa** cho từng em.
+- **Thao tác hàng loạt:** đánh dấu các ô ở đầu dòng hoặc ô chọn tất cả, rồi chọn **Chuyển lớp**, **Khóa**, **Mở khóa**, **Đặt lại mật khẩu** hoặc **Xóa**. Đặt lại mật khẩu hàng loạt sẽ tải ngay tệp Excel chứa mật khẩu mới.
+- **Xuất danh sách / Xuất lớp:** tải Excel không kèm mật khẩu. Có thể sửa tệp này rồi nhập lại với tùy chọn cập nhật.
+- **Hồ sơ học sinh:** bấm vào tên để xem các đợt đã thi, điểm, vi phạm, số lần được làm lại và lần đăng nhập gần nhất.
 
-- **Thêm học sinh:** nhập trực tiếp trong hộp thoại.
-- **Sửa** (biểu tượng bút): đổi họ tên, tên đăng nhập, lớp hoặc khóa tài khoản.
-- **Đặt lại mật khẩu** (biểu tượng chìa khóa): nhập mật khẩu mới hoặc để trống để tự tạo.
-- **Xóa:** xóa tài khoản, cả lớp hoặc cả lần nhập. Bài thi đã có được giữ lại.
+Xóa học sinh không xóa bài thi đã có: tài khoản bị ẩn và khóa, điểm vẫn còn trong kết quả. Thêm hoặc nhập lại đúng tên đăng nhập đó thì tài khoản được khôi phục với họ tên, lớp và mật khẩu mới, kèm lịch sử thi cũ.
 
 ## 6. Soạn và nhập đề Word
 
@@ -135,7 +148,7 @@ Vào **Đợt thi → Thêm đợt thi**, điền thông tin rồi bấm **Mở 
 | Số lần vi phạm tối đa | Vượt số này thì bài tự nộp; nhập 0 để chỉ ghi nhận |
 | Chế độ xem kết quả | Ẩn kết quả hoặc chỉ xem điểm; đáp án chỉ công bố được sau khi đóng đợt |
 
-Mỗi thời điểm chỉ có một đợt đang mở hoặc tạm dừng. Hệ thống tự trộn câu hỏi, phương án Phần I và ý Phần II cho từng học sinh.
+Mỗi thời điểm chỉ có một đợt đang mở hoặc tạm dừng. Hệ thống tự trộn câu hỏi, phương án Phần I và ý Phần II cho từng học sinh. Mỗi em trong đợt có một mã đề ba chữ số riêng, không trùng với em khác.
 
 ### Sửa, mở lại và xóa đợt
 
@@ -261,7 +274,7 @@ Dữ liệu nằm trong thư mục `data`. Hãy định kỳ chép thư mục n�
 
 **Cập nhật thủ công:** dừng máy chủ, chép thư mục `data` ra nơi an toàn, giải nén bản mới vào thư mục mới rồi chuyển `data` cũ sang.
 
-> Từ 1.0.10, cơ sở dữ liệu được nâng lên phiên bản 4. Bản 1.0.9 trở về trước không mở được dữ liệu này. Hãy sao lưu trước khi nâng.
+> Bản 1.0.11 nâng cơ sở dữ liệu lên phiên bản 5. Sau khi nâng, các bản cũ hơn không mở được dữ liệu này. Hãy sao lưu trước khi nâng.
 
 ## 16. Xử lý sự cố
 
@@ -271,7 +284,7 @@ Dữ liệu nằm trong thư mục `data`. Hãy định kỳ chép thư mục n�
 | Cùng Wi-Fi nhưng vẫn không vào được | Tắt chế độ cô lập thiết bị (AP/client isolation) trên bộ phát |
 | Học sinh không thấy đợt thi | Kiểm tra lớp của học sinh, trạng thái đợt và hạn chót vào phòng |
 | Học sinh không đăng nhập được | Vào Học sinh để đặt lại mật khẩu hoặc mở khóa tài khoản |
-| Báo đăng nhập quá nhiều lần | Chờ tối đa 5 phút rồi thử lại |
+| Trang giáo viên báo đăng nhập quá nhiều lần | Chờ tối đa 5 phút rồi thử lại. Học sinh không bị giới hạn số lần đăng nhập |
 | Không nhập được Word hoặc Excel | Kiểm tra **Bộ đọc Word và Excel** ở Hệ thống, đúng đuôi `.docx` / `.xlsx`, đúng dung lượng |
 | Không xác nhận được đề | Đánh dấu **Chỉ hiện câu lỗi** và sửa các câu còn lại |
 | Không bấm được Thêm đợt thi | Đóng đợt đang mở hoặc tạm dừng trước |
