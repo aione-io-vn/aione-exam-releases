@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng AIONE EXAM
 
-Áp dụng cho phiên bản 1.0.11. Ảnh minh họa dùng dữ liệu mẫu.
+Áp dụng cho phiên bản 1.0.12. Ảnh minh họa dùng dữ liệu mẫu.
 
 AIONE EXAM tổ chức thi trắc nghiệm trong mạng LAN của trường, tối đa 50 học sinh thi cùng lúc. Máy giáo viên chạy máy chủ. Học sinh chỉ cần trình duyệt, không cần Internet.
 
@@ -131,6 +131,8 @@ Dùng tệp `.docx`, tối đa 25 MB. Cách nhanh nhất là bấm **Tải file 
 5. Bấm **Xem thử như học sinh** để làm thử.
 6. Bấm **Xác nhận đề**. Đề còn câu lỗi thì chưa xác nhận được.
 
+**Đổi tên đề** bất cứ lúc nào, kể cả đề đã dùng để thi: bấm biểu tượng bút trong danh sách đề, hoặc sửa ô Tên đề trong trang chi tiết rồi bấm **Lưu tên**. Tên mới hiện ở đợt thi, kết quả và phòng chờ học sinh; nhật ký ghi lại tên cũ và tên mới. Danh sách đề, đợt thi và kết quả có cột **Ngày tạo**; đợt đã đóng có thêm giờ đóng.
+
 Dùng **Nhân bản đề** khi muốn chỉnh một bản khác mà giữ nguyên đề cũ. Đề đã mở thi không đổi được cấu hình điểm, hãy nhân bản. Đề đã dùng cho đợt thi chỉ xóa được sau khi xóa các đợt đó.
 
 ## 7. Tạo đợt thi
@@ -200,7 +202,7 @@ Khung chi tiết còn ghi các lần vi phạm (rời cửa sổ, chuyển thẻ
 
 **Lưu ý**
 
-- Giữ toàn màn hình và không chuyển sang cửa sổ khác. Các lần rời đi được ghi nhận và có thể làm bài tự nộp.
+- Giữ toàn màn hình và không chuyển sang cửa sổ khác. Nếu thoát toàn màn hình (phím Esc) hoặc chuyển cửa sổ (Alt+Tab), bài thi bị che kín cho đến khi bấm **Quay lại toàn màn hình** hoặc **Tiếp tục làm bài**. Đồng hồ vẫn chạy, mỗi lần đều được ghi nhận và vượt số lần cho phép thì bài tự nộp. Máy không hỗ trợ toàn màn hình (như iPhone) vẫn thi được nhưng bị ghi nhận.
 - Mất mạng: cứ làm tiếp, lựa chọn được giữ trên máy và gửi lại khi có mạng. Báo giáo viên nếu quá 1 phút.
 - Tải lại trang hoặc máy tắt: đăng nhập lại và bấm **Tiếp tục làm bài**. Đề giữ nguyên và **đồng hồ vẫn chạy**.
 - Học sinh quên mật khẩu thì nhờ giáo viên đặt lại.
