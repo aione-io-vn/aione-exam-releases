@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng AIONE EXAM
 
-Áp dụng cho phiên bản 1.0.12. Ảnh minh họa dùng dữ liệu mẫu.
+Áp dụng cho phiên bản 1.0.13. Ảnh minh họa dùng dữ liệu mẫu.
 
 AIONE EXAM tổ chức thi trắc nghiệm trong mạng LAN của trường, tối đa 50 học sinh thi cùng lúc. Máy giáo viên chạy máy chủ. Học sinh chỉ cần trình duyệt, không cần Internet.
 
@@ -84,13 +84,13 @@ Trang **Học sinh** chia hai cột: **Lớp học** bên trái, danh sách họ
 1. Bấm **Nhập Excel**. Trong hộp thoại có nút **Tải Excel mẫu**.
 2. Tệp gồm bốn cột **Họ tên**, **Tên đăng nhập**, **Mật khẩu**, **Lớp**, tối đa 1.000 học sinh.
    - Tên đăng nhập: 3–30 ký tự, chỉ gồm chữ không dấu, số và các dấu `.` `_` `-`.
-   - Mật khẩu: 4–50 ký tự. **Để trống thì hệ thống tự tạo.**
+   - Mật khẩu: 4–50 ký tự, **bắt buộc**. Học sinh đăng nhập bằng đúng mật khẩu trong tệp; dòng thiếu mật khẩu bị bỏ qua.
    - Đặt ô là dạng **Văn bản** nếu tên đăng nhập hoặc mật khẩu bắt đầu bằng số 0.
-3. Đánh dấu **Cập nhật học sinh đã có** nếu muốn đổi họ tên và lớp của các em đã có theo tệp. Mật khẩu của các em này giữ nguyên.
+3. Đánh dấu **Cập nhật học sinh đã có** nếu muốn đổi họ tên và lớp của các em đã có theo tệp. Mật khẩu của các em này giữ nguyên, ô Mật khẩu có thể để trống.
 4. Bấm **Kiểm tra tệp**. Hệ thống cho biết số em thêm mới, cập nhật, không đổi, bị bỏ qua và lý do từng dòng lỗi. **Chưa có gì được lưu ở bước này.**
-5. Bấm **Xác nhận nhập**. Sau đó bấm **Tải tài khoản và mật khẩu** để lấy danh sách phát cho học sinh. Nhập nhầm thì bấm **Hoàn tác lần nhập**.
+5. Bấm **Xác nhận nhập**. Không cần tải gì thêm: học sinh đăng nhập ngay bằng mật khẩu trong tệp. Nhập nhầm thì bấm **Hoàn tác lần nhập**.
 
-Danh sách mật khẩu chỉ giữ trong 5 phút. Hệ thống không lưu mật khẩu dạng đọc được, nên quá thời gian này thì phải đặt lại mật khẩu.
+Hệ thống không lưu mật khẩu dạng đọc được. Hãy giữ tệp Excel gốc; khi học sinh quên mật khẩu thì đặt lại mật khẩu cho em đó.
 
 ### Thao tác với học sinh
 
@@ -117,11 +117,13 @@ Dùng tệp `.docx`, tối đa 25 MB. Cách nhanh nhất là bấm **Tải file 
 
 - Dùng tiêu đề `Phần I`, `Phần II`, `Phần III` và ghi `Câu 1.`, `Câu 2.` ở đầu câu.
 - Không đặt ký hiệu đáp án trong hộp văn bản (Text Box).
+- Hệ thống cũng nhận một số cách soạn khác: `Câu1.`, `Câu 1 -`, số câu do Word tự đánh dạng "Câu 1.", phương án `A:`, tiêu đề `I. TRẮC NGHIỆM…` / `II. …` / `III. …` viết in hoa, và Phần III ghi `Đáp số:` hoặc `ĐS:`, có thể kèm dấu chấm hoặc đơn vị sau số (`Đáp án: 12 cm`).
+- Nếu câu Phần I **không có phương án nào gạch chân** mà **đúng một phương án** được tô đậm, tô đỏ hoặc tô nền, hệ thống nhận phương án đó làm đáp án và ghi cảnh báo để giáo viên kiểm tra lại.
 - Hình, bảng, công thức và đoạn mã được giữ lại. Học sinh không thấy phần lời giải.
 
 ### Nhập và rà soát
 
-1. Chọn tệp rồi bấm **Nhập đề từ Word**.
+1. Chọn tệp rồi bấm **Nhập đề từ Word**. Khung **Kết quả nhập đề** cho biết số câu mỗi phần, các câu cần sửa kèm lý do, và các câu được nhận đáp án từ định dạng. Nếu không nhận được câu nào, thông báo sẽ gợi ý nguyên nhân, ví dụ thiếu chữ "Câu".
 2. Chọn từng câu ở cột trái để kiểm tra nội dung và đáp án. Đánh dấu **Chỉ hiện câu lỗi** để tìm nhanh.
 3. Sửa câu lỗi rồi bấm **Lưu câu hỏi**.
 4. Đặt thời lượng và điểm ở **Cấu hình điểm và thời lượng**, bấm **Lưu cấu hình**. Mặc định:
@@ -148,14 +150,14 @@ Vào **Đợt thi → Thêm đợt thi**, điền thông tin rồi bấm **Mở 
 | Thời lượng | Tính riêng cho từng học sinh, từ lúc bắt đầu làm bài |
 | Hạn chót vào phòng | Để trống nếu không giới hạn |
 | Số lần vi phạm tối đa | Vượt số này thì bài tự nộp; nhập 0 để chỉ ghi nhận |
-| Chế độ xem kết quả | Ẩn kết quả hoặc chỉ xem điểm; đáp án chỉ công bố được sau khi đóng đợt |
+| Chế độ xem kết quả | Ẩn kết quả, chỉ xem điểm, hoặc xem điểm và đáp án |
 
 Mỗi thời điểm chỉ có một đợt đang mở hoặc tạm dừng. Hệ thống tự trộn câu hỏi, phương án Phần I và ý Phần II cho từng học sinh. Mỗi em trong đợt có một mã đề ba chữ số riêng, không trùng với em khác.
 
 ### Sửa, mở lại và xóa đợt
 
 - **Sửa** (biểu tượng bút): khi đã có học sinh làm bài, đề và lớp được giữ nguyên. Đợt đã đóng chỉ sửa được tên và chế độ xem kết quả. Giảm thời lượng có thể làm học sinh đã quá giờ bị nộp bài, hệ thống sẽ hỏi lại trước khi lưu.
-- **Mở lại:** cho học sinh chưa thi vào thi. Nếu đáp án đã công bố thì được ẩn lại.
+- **Mở lại:** cho học sinh chưa thi vào thi. Đáp án đang công bố vẫn giữ nguyên; bấm **Ẩn đáp án** nếu cần.
 - **Xóa:** chỉ xóa được đợt đã đóng. Bài làm và điểm của đợt bị xóa theo.
 
 ## 8. Giám sát phòng thi
@@ -194,7 +196,7 @@ Khung chi tiết còn ghi các lần vi phạm (rời cửa sổ, chuyển thẻ
 
 3. Chọn câu trả lời. Bài tự lưu, trạng thái hiện ở đầu trang.
    - Phần II: chọn Đúng hoặc Sai cho **từng ý**.
-   - Phần III: nhập một số, tối đa 6 ký tự. Dấu phẩy hoặc dấu chấm thập phân đều được.
+   - Phần III: nhập một số, tối đa 6 ký tự. Dấu phẩy hoặc dấu chấm thập phân đều được, nhưng phải gõ đủ số: `0,5` đúng, còn `,5`, `5,` hoặc `+5` bị chấm sai.
    - Chỉnh **Cỡ chữ** từ 16 đến 24. Bấm vào hình để phóng to.
    - Bấm **Đánh dấu xem lại** với câu chưa chắc. Bấm số câu ở cột phải để chuyển nhanh.
    - Phím tắt: A–D chọn đáp án Phần I, ← → chuyển câu, F đánh dấu.
@@ -228,7 +230,7 @@ Vào **Kết quả**, bấm **Xem kết quả** ở đợt cần xem.
 | Chỉ xem điểm | Tổng điểm và điểm từng phần |
 | Xem điểm và đáp án | Điểm, bài làm và đáp án đúng |
 
-Đáp án **không tự công bố**. Sau khi đóng đợt, giáo viên bấm **Công bố đáp án** ở trang Đợt thi, hoặc chọn chế độ ở trang Kết quả rồi bấm **Lưu chế độ**. Bấm **Ẩn đáp án** để thu lại. Nếu lớp khác còn thi cùng đề, hãy chờ các lớp thi xong mới công bố.
+Đáp án **không tự công bố**. Giáo viên bấm **Công bố đáp án** ở trang Đợt thi, hoặc chọn chế độ ở trang Kết quả rồi bấm **Lưu chế độ**, vào **bất cứ lúc nào**, kể cả khi đợt đang mở. Chỉ em **đã nộp bài** mới thấy đáp án; em đang thi không nhận được đáp án. Nếu còn em đang làm bài, hộp xác nhận báo số em đó, vì em nộp trước có thể chuyển đáp án cho bạn. Bấm **Ẩn đáp án** để thu lại. Nếu lớp khác còn thi cùng đề, hãy chờ các lớp thi xong mới công bố. Khi đáp án đang công bố, nút **Cho làm lại** nhắc rằng em đó có thể đã xem đáp án.
 
 ## 11. Cho học sinh làm lại
 
